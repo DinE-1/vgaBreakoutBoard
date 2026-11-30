@@ -1,3 +1,7 @@
+<!-- boardrepo-badge:v1 -->
+[![View on BoardRepo](https://boardrepo.com/badge/github.svg?v=2)](https://boardrepo.com/b/04eb0859-e00a-4f6e-8a24-70ffb75f89b8?ref=github-readme)
+<!-- /boardrepo-badge:v1 -->
+
 # VGA Breakout
 
 A KiCad PCB breakout board providing easy access to VGA connector pins.
